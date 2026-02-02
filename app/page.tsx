@@ -71,7 +71,7 @@ export default function Home() {
       <div className={styles.card}>
         <p className={styles.kicker}>{farcasterConfig.miniapp.name}</p>
         <h1 className={styles.title}>Daily Check-In</h1>
-        <p className={styles.subtitle}>Hey {displayName}, keep your streak alive.</p>
+        <p className={styles.subtitle}>Hey {displayName}, keep your daily streak alive.</p>
 
         <div className={styles.dateRow}>
           <span className={styles.label}>Today</span>
